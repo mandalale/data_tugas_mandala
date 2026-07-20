@@ -1,0 +1,15 @@
+{
+  "max_pages": 30,
+  "max_articles": 200,
+  "start_date": null,
+  "end_date": null,
+  "max_workers": 8,
+  "delay_min": 1.0,
+  "delay_max": 3.0,
+  "max_retries": 3,
+  "drop_irrelevant": false,
+  "output_dir": "output",
+  "checkpoint_dir": "checkpoints",
+  "export_json": false,
+  "output_subfolder_per_keyword": true
+}
